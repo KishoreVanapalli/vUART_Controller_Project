@@ -22,11 +22,11 @@ Designed and verified an 8-bit Universal Asynchronous Receiver Transmitter (UART
 
 ## Output Waveform
 
-![Output](Waveform/waveform_run.png)
+![Output](Waveforms/waveform_run.png)
 
 ---
 
-![Output](Waveform/Uart_trancscript.png)
+![Output](Waveforms/Uart_trancscript.png)
 
 ### Data Flow
 
@@ -151,25 +151,25 @@ Idle -> Start -> Data Bits -> Stop -> Idle
 
 ### Single Byte Transmission
 
-![Single Byte Transmission](Waveform/waveform_tx_single.png)
+![Single Byte Transmission](Waveforms/waveform_tx_single.png)
 
 ---
 
 ### Multiple Byte Transmission
 
-![Multiple Byte Transmission](Waveform/waveform_tx_multiple.png)
+![Multiple Byte Transmission](Waveforms/waveform_tx_multiple.png)
 
 ---
 
 ### Valid Frame Reception
 
-![Valid Reception](Waveform/waveform_rx_valid.png)
+![Valid Reception](Waveforms/waveform_rx_valid.png)
 
 ---
 
 ### Loopback Communication
 
-![Loopback Communication](Waveform/waveform_loopback.png)
+![Loopback Communication](Waveforms/waveform_loopback.png)
 
 ---
 
